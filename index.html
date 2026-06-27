@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Master Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- WELCOME -->
+<div id="welcome" class="screen active">
+  <h1>🎯 Quiz Master Pro</h1>
+  <p>Test your knowledge</p>
+  <button onclick="showTopics()">Start Quiz</button>
+</div>
+
+<!-- TOPICS -->
+<div id="topics" class="screen">
+  <h2>Select Topic</h2>
+  <button onclick="startQuiz('html')">HTML</button>
+  <button onclick="startQuiz('css')">CSS</button>
+  <button onclick="startQuiz('js')">JavaScript</button>
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="screen">
+
+  <div class="top">
+    <span id="progressText"></span>
+    <span>⏱ <span id="timer">20</span>s</span>
+  </div>
+
+  <h2 id="question"></h2>
+  <div id="options"></div>
+
+  <div class="bar">
+    <div id="progressBar"></div>
+  </div>
+
+</div>
+
+<!-- RESULT -->
+<div id="result" class="screen">
+  <h2>🏆 Result</h2>
+  <div id="resultBox"></div>
+
+  <button onclick="restart()">Restart</button>
+  <button onclick="home()">Home</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
